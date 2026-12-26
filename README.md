@@ -6,6 +6,10 @@ How I designed AI agents that work inside manufacturing software, and why the ha
 
 <img src="https://saravana.dznrfolio.in/github-profile/agent-hub.gif" alt="AI Agent Hub in Zoho ERP" width="100%">
 
+<img src="agent-hub-cover.jpg" alt="Agent Hub in Zoho ERP: Production, Procurement and Quality agents working on the manufacturing dashboard (illustrative data)" width="100%">
+
+**[Read the full case study →](https://saravana.dznrfolio.in/work/enterprise-ai-agent-hub)** · research, flows and design principles (the detailed screens are password-protected; ask me for access)
+
 ## What shipped
 
 Four AI agents now work next to the people who run a factory's operations: a **Production Engineer**, **Sales**, **Procurement** and an **Inventory Manager**. Anything high-impact waits for a person to approve it.
