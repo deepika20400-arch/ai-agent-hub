@@ -41,4 +41,4 @@ Voice for agent actions.
 
 ---
 
-<sub>Product design by [Saravanakumar](https://github.com/saravanakumar-ux) at Zoho. Confidential details are left out.</sub>
+<sub>Product design by [Saravanakumar](https://github.com/saravanakumar-ux) and [Deepika](https://github.com/deepika20400-arch) at Zoho. Confidential details are left out.</sub>
